@@ -1,90 +1,115 @@
 <!DOCTYPE html>
-<html lang="zh-tw">
+<html lang="zh-Hant-TW">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>誰要跟你聊法律</title>
-    <link rel="icon" type="image/png" sizes="32x32" href="../images/favicon.png">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
-        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+    <meta name="description" content="欸比、泡泡、努克。三個臺大法律畢業生開的頻道。">
+    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
-    <div class="container">
-        <div class="header">
+    <main class="container">
+        <header class="header">
             <div class="cha"><img src="images/mainCha.png" alt=""></div>
-            <div class="title"><img src="images/mainTitle.png" alt=""></div>
+            <h1 class="title"><img src="images/mainTitle.png" alt="誰要跟你聊法律"></h1>
             <p class="subtitle">欸比、泡泡、努克。<br>三個臺大法律畢業生開的頻道，不想聊法律但沒有其他專長。</p>
-        </div>
+        </header>
 
-        <div class="buttons-container">
-            <button class="button"
-                onclick="window.open('https://podcasts.apple.com/tw/podcast/%E8%AA%B0%E8%A6%81%E8%B7%9F%E4%BD%A0%E8%81%8A%E6%B3%95%E5%BE%8B/id1734151124', '_blank')">
-                <img class="btn-normal" src="../images/btn01.png" alt="Apple Podcasts">
-                <img class="btn-hover" src="../images/btn01_hov.png" alt="Apple Podcasts">
-            </button>
+        <section class="book">
+            <h2 class="title"><img src="images/bookTitle.png" alt="新書上市"></h2>
+            <p class="subtitle">於 <time datetime="2026-12-09">2026.12.09</time> 全台各大通路同步上市</p>
+        </section>
 
-            <button class="button"
-                onclick="window.open('https://open.spotify.com/show/5dKyHMpmVOaACVavSU10be?si=ZqmeSQthQ9udl8iql5FZLQ', '_blank')">
-                <img class="btn-normal" src="../images/btn02.png" alt="Spotify">
-                <img class="btn-hover" src="../images/btn02_hov.png" alt="Spotify">
-            </button>
+        <nav class="buttons-container" aria-label="購書連結">
+            <a class="button" href="https://reurl.cc/yWxYMl" target="_blank">
+                <img class="btn-normal" src="images/btn10.png" alt="誠品">
+                <img class="btn-hover" src="images/btn10_hov.png" alt="">
+            </a>
 
-            <button class="button"
-                onclick="window.open('https://podcast.kkbox.com/channel/8rbrg7QiHXLPzPWFCD', '_blank')">
-                <img class="btn-normal" src="../images/btn03.png" alt="KKBOX">
-                <img class="btn-hover" src="../images/btn03_hov.png" alt="KKBOX">
-            </button>
+            <a class="button" href="https://reurl.cc/Z8Y9bg" target="_blank">
+                <img class="btn-normal" src="images/btn11.png" alt="博客來">
+                <img class="btn-hover" src="images/btn11_hov.png" alt="">
+            </a>
 
-            <button class="button" onclick="window.open('https://www.youtube.com/@who_ooo_s_law', '_blank')">
-                <img class="btn-normal" src="../images/btn04.png" alt="YouTube">
-                <img class="btn-hover" src="../images/btn04_hov.png" alt="YouTube">
-            </button>
-        </div>
+            <a class="button" href="https://reurl.cc/KEV4Qm" target="_blank">
+                <img class="btn-normal" src="images/btn12.png" alt="MOMO">
+                <img class="btn-hover" src="images/btn12_hov.png" alt="">
+            </a>
 
-        <div class="divider"><img src="./images/mainLine.png" alt=""></div>
+            <a class="button" href="https://reurl.cc/enxAr7" target="_blank">
+                <img class="btn-normal" src="images/btn13.png" alt="金石堂">
+                <img class="btn-hover" src="images/btn13_hov.png" alt="">
+            </a>
+        </nav>
 
-        <div class="buttons-container">
-            <button class="button" onclick="window.open('https://www.instagram.com/who_ooo_s_law/', '_blank')">
-                <img class="btn-normal" src="../images/btn05.png" alt="IG">
-                <img class="btn-hover" src="../images/btn05_hov.png" alt="IG">
-            </button>
+        <div class="divider"><img src="images/mainLine.png" alt=""></div>
 
-            <button class="button"
-                onclick="window.open('https://www.threads.com/@who_ooo_s_law?xmt=AQF0kfZJCvsIk-wVEwA0z18r6mAPLfRmwpKLfBLamK8XRaw', '_blank')">
-                <img class="btn-normal" src="../images/btn06.png" alt="Threads">
-                <img class="btn-hover" src="../images/btn06_hov.png" alt="Threads">
-            </button>
+        <nav class="buttons-container" aria-label="收聽平台">
+            <a class="button"
+                href="https://podcasts.apple.com/tw/podcast/%E8%AA%B0%E8%A6%81%E8%B7%9F%E4%BD%A0%E8%81%8A%E6%B3%95%E5%BE%8B/id1734151124"
+                target="_blank">
+                <img class="btn-normal" src="images/btn01.png" alt="Apple Podcasts">
+                <img class="btn-hover" src="images/btn01_hov.png" alt="">
+            </a>
 
-            <button class="button" onclick="window.open('https://peing.net/zh-TW/whoslaw1', '_blank')">
-                <img class="btn-normal" src="../images/btn07.png" alt="匿名投稿">
-                <img class="btn-hover" src="../images/btn07_hov.png" alt="匿名投稿">
-            </button>
-        </div>
+            <a class="button" href="https://open.spotify.com/show/5dKyHMpmVOaACVavSU10be" target="_blank">
+                <img class="btn-normal" src="images/btn02.png" alt="Spotify">
+                <img class="btn-hover" src="images/btn02_hov.png" alt="">
+            </a>
 
-        <div class="divider"><img src="./images/mainLine.png" alt=""></div>
+            <a class="button" href="https://podcast.kkbox.com/channel/8rbrg7QiHXLPzPWFCD" target="_blank">
+                <img class="btn-normal" src="images/btn03.png" alt="KKBOX">
+                <img class="btn-hover" src="images/btn03_hov.png" alt="">
+            </a>
 
-        <div class="buttons-container">
-            <button class="button"
-                onclick="window.open('https://l.instagram.com/?u=https%3A%2F%2Fline.me%2FS%2Fsticker%2F30481331%2F%3Flang%3Dzh-Hant%26utm_source%3Dgnsh_stickerDetail%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnVWboInQvGjbVGCf2wLbGhtuYwYNEy3VtF7pZwUZ8PkhVCAfX-UkZIvAfbMc_aem_Zi8JDG9Rqr-djWX1Sw8qoA&e=AT64Bo8PVvD1Xog4HjVSlm9TazPtd-ecF9CXC2zbtG3oYsnpowhSJDvVOmkVQhbCitCtXS6lYYPnRMs_MJNCEZNGgZyiWdaT8bht4epC_w', '_blank')">
-                <img class="btn-normal" src="../images/btn08.png" alt="Line貼圖">
-                <img class="btn-hover" src="../images/btn08_hov.png" alt="Line貼圖">
-            </button>
+            <a class="button" href="https://www.youtube.com/@who_ooo_s_law" target="_blank">
+                <img class="btn-normal" src="images/btn04.png" alt="YouTube">
+                <img class="btn-hover" src="images/btn04_hov.png" alt="">
+            </a>
+        </nav>
 
-            <button class="button"
-                onclick="window.open('https://l.instagram.com/?u=https%3A%2F%2Fpay.soundon.fm%2Fpodcasts%2F3709b0ac-28ad-40a7-89bd-aac04ff16c86%3Futm_source%3Dig%26utm_medium%3Dsocial%26utm_content%3Dlink_in_bio%26fbclid%3DPAZXh0bgNhZW0CMTEAc3J0YwZhcHBfaWQMMjU2MjgxMDQwNTU4AAGnG31nfKvqflz0KWvKWgD7piD0sq9c6cVruK7p1lTHnkExnNL_En4A-xc14s8_aem_U4dsNkxdP_C23higPhHkBw&e=AT7N4s_U5-ZMEgkljjU_OBwtlaXewYFOtH1AxvOGEp01tay89VeA0FHkFCMYcyi8fjtoSaGN6HwtjsV2NKKcSKMCdVLAoSNaZrDHSFP-5g', '_blank')">
-                <img class="btn-normal" src="../images/btn09.png" alt="贊助我們">
-                <img class="btn-hover" src="../images/btn09_hov.png" alt="贊助我們">
-            </button>
-        </div>
+        <div class="divider"><img src="images/mainLine.png" alt=""></div>
 
-        <div class="footer">
-            Copyright © 2025 who_ooo_s_law
-        </div>
-    </div>
+        <nav class="buttons-container" aria-label="社群與投稿">
+            <a class="button" href="https://www.instagram.com/who_ooo_s_law/" target="_blank">
+                <img class="btn-normal" src="images/btn05.png" alt="Instagram">
+                <img class="btn-hover" src="images/btn05_hov.png" alt="">
+            </a>
 
+            <a class="button" href="https://www.threads.com/@who_ooo_s_law" target="_blank">
+                <img class="btn-normal" src="images/btn06.png" alt="Threads">
+                <img class="btn-hover" src="images/btn06_hov.png" alt="">
+            </a>
+
+            <a class="button" href="https://peing.net/zh-TW/whoslaw1" target="_blank">
+                <img class="btn-normal" src="images/btn07.png" alt="匿名投稿">
+                <img class="btn-hover" src="images/btn07_hov.png" alt="">
+            </a>
+        </nav>
+
+        <div class="divider"><img src="images/mainLine.png" alt=""></div>
+
+        <nav class="buttons-container" aria-label="貼圖與贊助">
+            <a class="button" href="https://line.me/S/sticker/30481331/?lang=zh-Hant" target="_blank">
+                <img class="btn-normal" src="images/btn08.png" alt="LINE 貼圖">
+                <img class="btn-hover" src="images/btn08_hov.png" alt="">
+            </a>
+
+            <a class="button" href="https://pay.soundon.fm/podcasts/3709b0ac-28ad-40a7-89bd-aac04ff16c86"
+                target="_blank">
+                <img class="btn-normal" src="images/btn09.png" alt="贊助我們">
+                <img class="btn-hover" src="images/btn09_hov.png" alt="">
+            </a>
+        </nav>
+
+
+
+
+        <footer class="footer">Copyright © 2026 who_ooo_s_law</footer>
+    </main>
 </body>
 
 </html>
